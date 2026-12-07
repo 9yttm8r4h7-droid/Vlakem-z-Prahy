@@ -158,7 +158,7 @@ input[type="checkbox"] {
   text-decoration: underline;
 }
 
-/* 3. ZÁHLAVÍ A ZÁPATÍ: stejné na všech sedmi stránkách. */
+/* 3. ZÁHLAVÍ A ZÁPATÍ: společné pro všechny stránky. */
 .site-header, .site-footer {
   border-bottom: 1px solid var(--cara);
   padding: 25px 0;
