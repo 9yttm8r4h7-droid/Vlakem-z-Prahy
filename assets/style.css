@@ -1,5 +1,5 @@
 /* 1. SPOLEČNÉ NASTAVENÍ
-   Barvy celého webu změníš na tomto místě. */
+   Společné barevné proměnné webu; jednotlivá pravidla je používají pomocí var(). */
 :root {
   --pozadi: #faf9f5;
   --text: #26382f;

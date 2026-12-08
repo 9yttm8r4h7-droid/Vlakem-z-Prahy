@@ -10,14 +10,14 @@
     <link rel="canonical" href="https://9yttm8r4h7-droid.github.io/Vlakem-z-Prahy/krivoklat.html">
     <meta name="theme-color" content="#244b3e">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <!-- Vzhled je společný pro všechny stránky. -->
+    <!-- Externí soubor CSS obsahuje společné styly všech stránek. -->
     <link rel="stylesheet" href="assets/style.css">
-    <!-- defer spustí skript až po načtení HTML. -->
+    <!-- defer umožňuje souběžné stahování skriptu a jeho spuštění po zpracování HTML. -->
     <script src="assets/script.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#obsah">Přeskočit na obsah</a>
-    <!-- ZÁHLAVÍ A MENU: při změně navigace uprav všech deset HTML souborů. -->
+    <!-- ZÁHLAVÍ A MENU: navigace je společná pro všechny stránky a je zapsaná v každém HTML souboru samostatně. -->
     <header class="site-header">
       <div class="container header-inner">
         <a href="index.html" class="brand"><span class="brand-icon" aria-hidden="true">↟</span><span>Po kolejích <span class="brand-small">z Prahy</span></span></a>
@@ -40,7 +40,7 @@
         <p class="lead">V Berouně přestoupíš na trať do Rakovníka. Cílem je Křivoklát a procházka k hradu.</p>
         <div class="detail-tags"><span>Na celý den</span><span>Vyhraď si 6–8 hodin</span><span>Start v Praze</span></div>
       </header>
-      <!-- columns vytvoří dva sloupce; na mobilu je CSS složí pod sebe. -->
+      <!-- Třída columns používá CSS Grid: dva sloupce v poměru 2 : 1, při šířce do 700 px jeden sloupec. -->
       <div class="columns">
         <div class="story">
           <figure class="detail-photo">

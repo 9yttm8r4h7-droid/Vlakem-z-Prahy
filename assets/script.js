@@ -1,9 +1,8 @@
 "use strict";
 
 /* 0. UKLÁDÁNÍ
-   Každá položka má vlastní klíč a textovou hodnotu "ano" nebo "ne".
-   Není potřeba JSON ani převádění seznamů. Paměť pomůže, pokud prohlížeč
-   úložiště zakáže: ovládání dál funguje, jen se po obnovení zapomene. */
+   Volby se ukládají jednotlivě do localStorage jako "ano" nebo "ne".
+   Při nedostupném úložišti zůstávají dočasně v paměti skriptu. */
 const pamet = {};
 
 function nactiHodnotu(klic) {
@@ -48,7 +47,7 @@ function zobrazHvezdicky() {
 }
 
 function prepniVylet() {
-  // this je tlačítko, na které návštěvník právě klikl.
+  // this odkazuje na tlačítko, jehož obsluha události právě běží.
   const klic = "vylet-" + this.dataset.save;
   if (nactiHodnotu(klic) === "ano") {
     ulozHodnotu(klic, "ne");
